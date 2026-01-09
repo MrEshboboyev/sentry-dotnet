@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".env" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/SentryDotnet.Api/SentryDotnet.Api.csproj" />
+  </Folder>
+</Solution>

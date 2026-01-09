@@ -1,0 +1,6 @@
+@SentryDotnet.Api_HostAddress = http://localhost:5197
+
+GET {{SentryDotnet.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
